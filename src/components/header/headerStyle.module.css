@@ -1,0 +1,46 @@
+
+
+.header{
+    max-width: 1080px;
+    padding: 20rem 5rem 30rem 5rem;
+    margin: 0 auto;
+}
+
+.headerMenu{
+    background-color: rgba(23, 23, 23, 1);
+    border-radius: 25rem;
+    padding: 5rem;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.groupMenu{
+    font-size: 10em;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+}
+.menuItem {
+    padding: 7rem 10rem;
+    border-radius: 30rem;
+    transition: all linear 0.3s;
+    cursor: pointer;
+}
+.active{
+    background-color: rgba(253, 133, 58, 1);
+    transition: all linear 0.5s;
+    font-weight: bold;
+    
+}
+
+.logoContainer{
+    padding: 0px 50rem;
+}
+

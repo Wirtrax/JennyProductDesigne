@@ -1,0 +1,66 @@
+.hirMeContainer{
+    max-width: 1440px;
+    padding: 55rem 32rem 50rem 32rem;
+    margin: 0 auto;
+    display: flex;
+    
+}
+.contentContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 30rem;
+    max-width: 250rem;
+    
+}
+.effect {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle {
+    position: absolute;
+    border: 2px solid rgba(253, 133, 58, 1);
+    border-radius: 50%;
+    z-index: 0; 
+    transform: scale(0);
+    transition: transform 0.5s ease-in-out;
+}
+
+.circle.active {
+    transform: scale(1); 
+}
+
+.image {
+
+    transition: transform 0.5s ease-in-out;
+}
+
+.imageDown {
+    transform: translateY(20px); 
+}
+.textColor{
+    color:rgba(152, 162, 179, 1) ;
+}
+.earningProject{
+    padding-bottom: 14rem;
+    font-size: 18rem;
+    font-weight: 600;
+}
+.complete{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.moreInfo{
+    padding: 20rem 30rem;
+    border-radius: 16rem;
+    border: 1px solid black;
+    
+   text-decoration: unset;
+   color: black;
+
+   font-weight: 600;
+   font-size: 16rem;
+}

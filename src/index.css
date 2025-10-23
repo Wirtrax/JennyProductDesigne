@@ -1,0 +1,11 @@
+@import url('fonts/stylesheet.css');
+html{
+  font-size: 2px;
+}
+*{
+  margin: 0px;
+  padding: 0px;
+  font-size: 10rem;
+  font-family: 'Lufga';
+}
+

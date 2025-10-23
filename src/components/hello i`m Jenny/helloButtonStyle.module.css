@@ -1,0 +1,19 @@
+.helloButton{
+    width: auto;
+    display: inline-block;
+    border-radius: 19rem;
+    border: 1px solid black;
+    position: relative;
+   
+}
+.helloButtonText{
+    
+    padding: 7rem 13rem;
+    font-size: 10rem;
+}
+.effect{
+    transform: translate(80%, -50%);
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}

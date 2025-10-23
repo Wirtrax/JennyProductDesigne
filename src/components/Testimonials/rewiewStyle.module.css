@@ -1,0 +1,42 @@
+.rewCon {
+    padding: 13rem; 
+    border-radius: 12rem; 
+    background-color: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(10px);
+    width: 385rem; 
+    color: white;
+    flex: 0 0 auto; 
+    
+}
+
+.rewCon:hover {
+    border: 1px solid white;
+}
+
+.headerContentRew {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.personeInfo {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 5rem; 
+    padding-bottom: 10rem;
+}
+
+.grade {
+    display: flex;
+    align-items: center;
+}
+
+.starImg {
+    padding-right: 3rem; 
+}
+
+.rewText {
+    font-weight: 300;
+    padding-top: 10rem; 
+}

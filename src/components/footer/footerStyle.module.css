@@ -1,0 +1,107 @@
+.footer {
+    
+    width: 100%;
+    background-color: #272727;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    margin-top: 97px;
+}
+
+.containerFooter {
+    padding: 0 4%;
+}
+
+.titleFooter {
+    color: white;
+    font-size: 64px;
+    padding: 50px 0;
+}
+
+.btnFooter button {
+    display: flex;
+    align-items: center;
+    padding: 14px 33px;
+    font-size: 26px;
+}
+
+.footerHeader {
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gridFooterContainer {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 2fr;
+    grid-gap: 29px;
+    padding: 55px 0;
+    border-top: 2px solid #475467;
+    border-bottom: 2px solid #475467;
+}
+
+.iconsFooter {
+    margin-top: 34px;
+}
+
+.descriptionFooter {
+    padding-top: 54px;
+    color: white;
+    font-size: 20px;
+}
+
+.nameFooter {
+    font-size: 20px;
+    color: #FD853A;
+    font-weight: 600;
+    padding-bottom: 28px;
+}
+
+.listFooter a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menuFooter {
+    list-style: none;
+}
+
+.listFooter {
+    padding-bottom: 20px;
+}
+
+.emailFooter {
+    width: 300px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.iconFooter {
+    background-color: #FD853A;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 13px 11px;
+}
+
+.emailFooter input {
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    padding-left: 14px;
+}
+
+.copyFooter1 {
+    font-size: 20px;
+    color: white;
+}
+
+.copy {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+}

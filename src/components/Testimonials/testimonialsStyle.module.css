@@ -1,0 +1,42 @@
+.reviewsContent{
+   background-image: url('../../image/background/Frame 58.png');
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover; 
+   padding: 70rem 0 90rem 0;
+   border-radius: 20rem;
+} 
+.testimonialsContainer{
+    max-width: 1440px;
+    padding: 0px 32rem;
+    margin: 0 auto;
+    color: white;
+}
+.reviewsTitle{
+    max-width: 400rem;
+    text-align: center;
+    margin: 0 auto;
+}
+.reviewsTitleP{
+    padding-top:5rem ;
+}
+.reviews {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 50rem 1px 1px 1px ;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab; 
+
+}
+.reviews::-webkit-scrollbar {
+    display: none;
+}
+
+.reviews:active {
+    cursor: grabbing;
+}
+
+

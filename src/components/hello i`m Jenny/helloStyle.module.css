@@ -1,0 +1,101 @@
+.helloContainer {
+    max-width: 1440px;
+    padding: 0px 32rem;
+    margin: 0 auto;
+    height: 85vh;
+    position: relative;
+}
+
+.titleContainer {
+    z-index: -1;
+    width: 93%;
+    position: absolute;
+    transition:all 0.5s ease
+}
+
+.title {
+    font-size: 96px;
+    font-weight: 500;
+    line-height: 0.97;
+    padding-top: 12rem;
+}
+
+.effectContainer {
+    font-size: 96px;
+    position: relative;
+}
+
+.titleEffect {
+    transform: translate(-80%, 40%);
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.OrangeText {
+    font-size: 96px;
+    color: rgba(253, 133, 58, 1);
+}
+
+.infoContainer {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+}
+
+.JennyImg {
+    position: relative;
+    height: 636px;
+
+}
+
+.bgJenny {
+    position: absolute;
+    width: 200%;
+    height: 70%;
+    background-color: rgba(254, 177, 115, 1);
+    border-radius: 10000px 10000px 0 0;
+    bottom: 0px;
+    transform: translate(-25%, 0);
+
+    z-index: -1;
+}
+
+.infoJenny {
+    align-self: center;
+    width: 420px;
+    transition: padding 0.5s ease;
+}
+
+.infoTetx {
+    color: rgba(52, 64, 84, 1);
+}
+
+.infoStar {
+    text-align: right;
+}
+
+.JennyAge {
+    font-weight: bold;
+    font-size: 20rem;
+}
+
+.bgJennyEffect {
+   position: absolute;
+    transform: translate(-28%, -10%) scale(0) ;
+    z-index: -1;
+    transition: transform 0.5s ease;
+}
+.helloContainer:hover .bgJennyEffect {
+    transform: translate(-28%, -10%) scale(1);
+}
+.helloContainer:hover .titleContainer{
+    opacity: 0;
+    transform: translateY(100%);
+}
+.helloContainer:hover .infoJenny{
+    padding-bottom: 30%;
+}

@@ -1,0 +1,11 @@
+.experiencContainer{
+    max-width: 1440px;
+    padding: 0px 32rem;
+    margin: 0 auto;
+}
+.contentContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}

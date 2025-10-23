@@ -1,0 +1,73 @@
+.servicesCard {
+    display: flex;
+    height: 508px;
+    max-width: 416px;
+    flex-direction: column;
+    gap: 15rem;
+    justify-content: space-between;
+}
+
+.cardServicesTitle {
+    box-sizing: border-box;
+    align-self: start;
+    padding: 25rem 0rem 15rem 18rem;
+    width: 100%;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.103);
+    color: white;
+    font-weight: 500;
+}
+
+.button {
+    position: absolute;
+    bottom: 0px;
+    right: 5px;
+}
+
+.descriptionBox {
+    background: #e0e0e0;
+    padding: 16px;
+    border-radius: 50px;
+    text-align: center;
+    color: #333;
+    text-align: left;
+    display: inline-block;
+    font-size: 8rem;
+    
+}
+
+.pointsBox {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.pointItem {
+    position: relative;
+    font-size: 14px;
+    color: #444;
+    padding-left: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.pointItem::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background: orange;
+    border-radius: 50%;
+}
+
+.highlightBox {
+    font-weight: 300;
+    font-size: 20px;
+    
+
+}

@@ -1,0 +1,39 @@
+.haveIdea{
+    max-width: 850px;
+    padding: 55rem 32rem 50rem 32rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap:5rem;
+}
+.send{
+    box-sizing: border-box;
+    padding: 10rem;
+    border-radius: 50rem;
+    border: 1px solid rgba(128, 128, 128, 0.342);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.inputSendCont{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.sendInput{
+    border: none;
+    outline: none;
+    padding: 5rem 3rem 5rem 2rem ;
+    width: 100%;
+}
+.iconsHaveIdea{
+    display: flex;
+    justify-content: space-between;
+}
+.haveIdeaIcon{
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,76 @@
+.portfolioCard {
+    width: 320rem;
+    height: 185rem;
+    background-image: url('../../image/portfolio/portfolio.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10rem;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    
+    transition: all 0.3s ease;
+}
+
+.portfolioArrow {
+    position: absolute;
+    top: 10rem;
+    right: 10rem;
+    transition: background-color 0.3s ease;
+}
+
+.cardInfo {
+    position: absolute;
+    bottom: 5rem;
+    left: 10rem;
+    right: 10rem;
+    width: 87%;
+    padding: 10rem;
+    
+    border-radius: 10rem;
+
+    color: white;
+
+    background: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    
+    transition: all 0.3s ease;
+}
+
+.cardInfo h4 {
+    font-size: 30rem;
+    margin: 0;
+    
+    position: relative;
+    transform: translateY(60rem); 
+    
+    transition: transform 0.3s ease;
+}
+
+.cardInfo p {
+    margin: 0;
+    opacity: 0;
+    transform: translateY(20rem); 
+    
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.portfolioCard:hover .cardInfo {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px); 
+}
+
+.portfolioCard:hover .cardInfo h4 {
+    transform: translateY(0); 
+}
+.portfolioCard:hover .cardInfo p {
+    opacity: 1;
+    transform: translateY(0); 
+}

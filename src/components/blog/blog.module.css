@@ -1,0 +1,45 @@
+.Blogs{
+
+    max-width: 1440px;
+    padding: 55rem 32rem 50rem 32rem;
+    margin: 0 auto;
+}
+.BlogsCorn{
+
+}
+.BlogsTitle{
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25rem;
+}
+.titleText{
+    max-width: 300rem;
+}
+
+.cardContainer{
+    display: flex;
+    justify-content: space-between;
+    gap: 5rem;
+    
+}
+.paginationContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 20rem 0rem;
+}
+.dot {
+    height: 10px;
+    border-radius: 5px;
+    background: rgb(255, 255, 255);
+    margin: 5px;
+}
+
+.activeDot {
+    height: 10px;
+    border-radius: 5px;
+    background: rgba(253, 133, 58, 1);
+}

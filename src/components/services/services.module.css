@@ -1,0 +1,53 @@
+.services{
+
+    background-image: url('../../image/background/Frame 58.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 15rem;
+    
+    
+}
+.servicesCorn{
+    background-image: url('../../image/background/Frame 65.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 60rem 0 0 0;
+}
+.servicesTitle{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50rem;
+}
+.titleText{
+    max-width: 300rem;
+}
+
+.cardContainer{
+    display: flex;
+    justify-content: space-between;
+    gap: 5rem;
+    
+}
+.paginationContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 20rem 0rem;
+}
+.dot {
+    height: 10px;
+    border-radius: 5px;
+    background: rgb(255, 255, 255);
+    margin: 5px;
+}
+
+.activeDot {
+    height: 10px;
+    border-radius: 5px;
+    background: rgba(253, 133, 58, 1);
+}

@@ -1,0 +1,53 @@
+.portfolioContainer {
+    max-width: 1440px;
+    padding: 55rem 32rem 50rem 32rem;
+    margin: 0 auto;
+}
+
+.portfolioTitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.portfolioTitle > :first-child { 
+    max-width: 350rem;
+}
+
+.infoContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20rem;
+
+    padding: 30rem 0;
+}
+.portfolioButtons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+
+.portfolioButton{
+    padding: 7rem 14rem;
+    background-color: #F2F4F7;
+    border-radius: 15rem;
+}
+.sideIformation{
+    padding-top: 35rem;
+    margin: 0 auto;
+    max-width: 380rem;
+    
+}
+.sideTitle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    padding-bottom: 10rem;
+}
+.sideIformation p {
+    text-align: center;
+}

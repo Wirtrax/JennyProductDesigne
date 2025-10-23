@@ -1,0 +1,8 @@
+.buttonContainer{
+    padding: 9rem;
+    border-radius: 30rem;
+    background-color: rgba(253, 133, 58, 1);
+    width: auto;
+    display: inline-block;
+    border: 1rem solid rgba(253, 133, 58, 1);
+}
